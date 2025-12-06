@@ -1,0 +1,149 @@
+﻿  geometry.cpp
+C:\pg\Project2\geometry.cpp(4,69): warning C4244: инициализация: преобразование "const T" в "T", возможна потеря данных
+C:\pg\Project2\geometry.cpp(4,69): warning C4244:         with
+C:\pg\Project2\geometry.cpp(4,69): warning C4244:         [
+C:\pg\Project2\geometry.cpp(4,69): warning C4244:             T=int
+C:\pg\Project2\geometry.cpp(4,69): warning C4244:         ]
+C:\pg\Project2\geometry.cpp(4,69): warning C4244:         and
+C:\pg\Project2\geometry.cpp(4,69): warning C4244:         [
+C:\pg\Project2\geometry.cpp(4,69): warning C4244:             T=float
+C:\pg\Project2\geometry.cpp(4,69): warning C4244:         ]
+C:\pg\Project2\geometry.cpp(4,76): warning C4244: инициализация: преобразование "const T" в "T", возможна потеря данных
+C:\pg\Project2\geometry.cpp(4,76): warning C4244:         with
+C:\pg\Project2\geometry.cpp(4,76): warning C4244:         [
+C:\pg\Project2\geometry.cpp(4,76): warning C4244:             T=int
+C:\pg\Project2\geometry.cpp(4,76): warning C4244:         ]
+C:\pg\Project2\geometry.cpp(4,76): warning C4244:         and
+C:\pg\Project2\geometry.cpp(4,76): warning C4244:         [
+C:\pg\Project2\geometry.cpp(4,76): warning C4244:             T=float
+C:\pg\Project2\geometry.cpp(4,76): warning C4244:         ]
+C:\pg\Project2\geometry.cpp(4,83): warning C4244: инициализация: преобразование "const T" в "T", возможна потеря данных
+C:\pg\Project2\geometry.cpp(4,83): warning C4244:         with
+C:\pg\Project2\geometry.cpp(4,83): warning C4244:         [
+C:\pg\Project2\geometry.cpp(4,83): warning C4244:             T=int
+C:\pg\Project2\geometry.cpp(4,83): warning C4244:         ]
+C:\pg\Project2\geometry.cpp(4,83): warning C4244:         and
+C:\pg\Project2\geometry.cpp(4,83): warning C4244:         [
+C:\pg\Project2\geometry.cpp(4,83): warning C4244:             T=float
+C:\pg\Project2\geometry.cpp(4,83): warning C4244:         ]
+C:\pg\Project2\geometry.cpp(6,69): warning C4244: инициализация: преобразование "const T" в "T", возможна потеря данных
+C:\pg\Project2\geometry.cpp(6,69): warning C4244:         with
+C:\pg\Project2\geometry.cpp(6,69): warning C4244:         [
+C:\pg\Project2\geometry.cpp(6,69): warning C4244:             T=int
+C:\pg\Project2\geometry.cpp(6,69): warning C4244:         ]
+C:\pg\Project2\geometry.cpp(6,69): warning C4244:         and
+C:\pg\Project2\geometry.cpp(6,69): warning C4244:         [
+C:\pg\Project2\geometry.cpp(6,69): warning C4244:             T=float
+C:\pg\Project2\geometry.cpp(6,69): warning C4244:         ]
+C:\pg\Project2\geometry.cpp(6,76): warning C4244: инициализация: преобразование "const T" в "T", возможна потеря данных
+C:\pg\Project2\geometry.cpp(6,76): warning C4244:         with
+C:\pg\Project2\geometry.cpp(6,76): warning C4244:         [
+C:\pg\Project2\geometry.cpp(6,76): warning C4244:             T=int
+C:\pg\Project2\geometry.cpp(6,76): warning C4244:         ]
+C:\pg\Project2\geometry.cpp(6,76): warning C4244:         and
+C:\pg\Project2\geometry.cpp(6,76): warning C4244:         [
+C:\pg\Project2\geometry.cpp(6,76): warning C4244:             T=float
+C:\pg\Project2\geometry.cpp(6,76): warning C4244:         ]
+  main.cpp
+C:\pg\Project2\tgaimage.h(58,54): warning C4244: =: преобразование "float" в "unsigned char", возможна потеря данных
+  (компиляция исходного файла "main.cpp")
+  
+C:\pg\Project2\main.cpp(40,22): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+C:\pg\Project2\main.cpp(48,63): warning C4244: аргумент: преобразование "double" в "const _Ty", возможна потеря данных
+C:\pg\Project2\main.cpp(48,63): warning C4244:         with
+C:\pg\Project2\main.cpp(48,63): warning C4244:         [
+C:\pg\Project2\main.cpp(48,63): warning C4244:             _Ty=float
+C:\pg\Project2\main.cpp(48,63): warning C4244:         ]
+C:\pg\Project2\main.cpp(48,59): warning C4244: =: преобразование "const _Ty" в "unsigned char", возможна потеря данных
+C:\pg\Project2\main.cpp(48,59): warning C4244:         with
+C:\pg\Project2\main.cpp(48,59): warning C4244:         [
+C:\pg\Project2\main.cpp(48,59): warning C4244:             _Ty=float
+C:\pg\Project2\main.cpp(48,59): warning C4244:         ]
+  model.cpp
+C:\pg\Project2\tgaimage.h(58,54): warning C4244: =: преобразование "float" в "unsigned char", возможна потеря данных
+  (компиляция исходного файла "model.cpp")
+  
+C:\pg\Project2\model.cpp(82,52): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+C:\pg\Project2\model.cpp(82,52): warning C4244:         with
+C:\pg\Project2\model.cpp(82,52): warning C4244:         [
+C:\pg\Project2\model.cpp(82,52): warning C4244:             T=float
+C:\pg\Project2\model.cpp(82,52): warning C4244:         ]
+C:\pg\Project2\model.cpp(82,52): warning C4244:         and
+C:\pg\Project2\model.cpp(82,52): warning C4244:         [
+C:\pg\Project2\model.cpp(82,52): warning C4244:             T=int
+C:\pg\Project2\model.cpp(82,52): warning C4244:         ]
+C:\pg\Project2\model.cpp(82,20): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+C:\pg\Project2\model.cpp(82,20): warning C4244:         with
+C:\pg\Project2\model.cpp(82,20): warning C4244:         [
+C:\pg\Project2\model.cpp(82,20): warning C4244:             T=float
+C:\pg\Project2\model.cpp(82,20): warning C4244:         ]
+C:\pg\Project2\model.cpp(82,20): warning C4244:         and
+C:\pg\Project2\model.cpp(82,20): warning C4244:         [
+C:\pg\Project2\model.cpp(82,20): warning C4244:             T=int
+C:\pg\Project2\model.cpp(82,20): warning C4244:         ]
+C:\pg\Project2\model.cpp(87,51): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+C:\pg\Project2\model.cpp(87,51): warning C4244:         with
+C:\pg\Project2\model.cpp(87,51): warning C4244:         [
+C:\pg\Project2\model.cpp(87,51): warning C4244:             T=float
+C:\pg\Project2\model.cpp(87,51): warning C4244:         ]
+C:\pg\Project2\model.cpp(87,51): warning C4244:         and
+C:\pg\Project2\model.cpp(87,51): warning C4244:         [
+C:\pg\Project2\model.cpp(87,51): warning C4244:             T=int
+C:\pg\Project2\model.cpp(87,51): warning C4244:         ]
+C:\pg\Project2\model.cpp(87,20): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+C:\pg\Project2\model.cpp(87,20): warning C4244:         with
+C:\pg\Project2\model.cpp(87,20): warning C4244:         [
+C:\pg\Project2\model.cpp(87,20): warning C4244:             T=float
+C:\pg\Project2\model.cpp(87,20): warning C4244:         ]
+C:\pg\Project2\model.cpp(87,20): warning C4244:         and
+C:\pg\Project2\model.cpp(87,20): warning C4244:         [
+C:\pg\Project2\model.cpp(87,20): warning C4244:             T=int
+C:\pg\Project2\model.cpp(87,20): warning C4244:         ]
+C:\pg\Project2\model.cpp(100,53): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+C:\pg\Project2\model.cpp(100,53): warning C4244:         with
+C:\pg\Project2\model.cpp(100,53): warning C4244:         [
+C:\pg\Project2\model.cpp(100,53): warning C4244:             T=float
+C:\pg\Project2\model.cpp(100,53): warning C4244:         ]
+C:\pg\Project2\model.cpp(100,53): warning C4244:         and
+C:\pg\Project2\model.cpp(100,53): warning C4244:         [
+C:\pg\Project2\model.cpp(100,53): warning C4244:             T=int
+C:\pg\Project2\model.cpp(100,53): warning C4244:         ]
+C:\pg\Project2\model.cpp(100,20): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+C:\pg\Project2\model.cpp(100,20): warning C4244:         with
+C:\pg\Project2\model.cpp(100,20): warning C4244:         [
+C:\pg\Project2\model.cpp(100,20): warning C4244:             T=float
+C:\pg\Project2\model.cpp(100,20): warning C4244:         ]
+C:\pg\Project2\model.cpp(100,20): warning C4244:         and
+C:\pg\Project2\model.cpp(100,20): warning C4244:         [
+C:\pg\Project2\model.cpp(100,20): warning C4244:             T=int
+C:\pg\Project2\model.cpp(100,20): warning C4244:         ]
+  our_gl.cpp
+C:\pg\Project2\tgaimage.h(58,54): warning C4244: =: преобразование "float" в "unsigned char", возможна потеря данных
+  (компиляция исходного файла "our_gl.cpp")
+  
+C:\pg\Project2\our_gl.cpp(64,21): warning C4244: =: преобразование "T" в "T", возможна потеря данных
+C:\pg\Project2\our_gl.cpp(64,21): warning C4244:         with
+C:\pg\Project2\our_gl.cpp(64,21): warning C4244:         [
+C:\pg\Project2\our_gl.cpp(64,21): warning C4244:             T=float
+C:\pg\Project2\our_gl.cpp(64,21): warning C4244:         ]
+C:\pg\Project2\our_gl.cpp(64,21): warning C4244:         and
+C:\pg\Project2\our_gl.cpp(64,21): warning C4244:         [
+C:\pg\Project2\our_gl.cpp(64,21): warning C4244:             T=int
+C:\pg\Project2\our_gl.cpp(64,21): warning C4244:         ]
+C:\pg\Project2\our_gl.cpp(65,25): warning C4244: =: преобразование "T" в "T", возможна потеря данных
+C:\pg\Project2\our_gl.cpp(65,25): warning C4244:         with
+C:\pg\Project2\our_gl.cpp(65,25): warning C4244:         [
+C:\pg\Project2\our_gl.cpp(65,25): warning C4244:             T=float
+C:\pg\Project2\our_gl.cpp(65,25): warning C4244:         ]
+C:\pg\Project2\our_gl.cpp(65,25): warning C4244:         and
+C:\pg\Project2\our_gl.cpp(65,25): warning C4244:         [
+C:\pg\Project2\our_gl.cpp(65,25): warning C4244:             T=int
+C:\pg\Project2\our_gl.cpp(65,25): warning C4244:         ]
+C:\pg\Project2\our_gl.cpp(69,28): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+C:\pg\Project2\our_gl.cpp(73,54): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+  tgaimage.cpp
+C:\pg\Project2\tgaimage.h(58,54): warning C4244: =: преобразование "float" в "unsigned char", возможна потеря данных
+  (компиляция исходного файла "tgaimage.cpp")
+  
+  Создание кода...
+  Project2.vcxproj -> C:\pg\Project2\x64\Debug\Project2.exe
